@@ -1,0 +1,78 @@
+{
+  "schema": "cain42.ksr9s.report.v1",
+  "study": "KSR-9S",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T00:00:00Z",
+  "design": {
+    "L": [
+      3,
+      4
+    ],
+    "n_per_salt": 120,
+    "examples": 14,
+    "pilot_examples": 6,
+    "gate": 0.5,
+    "sesoi": 0.05,
+    "salts": [
+      "ksr9s-alpha-2026-12-02",
+      "ksr9s-beta-2026-12-02"
+    ]
+  },
+  "runs": [
+    {
+      "salt": "ksr9s-alpha-2026-12-02",
+      "L": 3,
+      "deep": false,
+      "n": 120,
+      "instrument_gate": 0.0,
+      "g0_exact_on_pilot": 1.0,
+      "stopped": "INSTRUMENT_GATE_FAILED"
+    },
+    {
+      "salt": "ksr9s-beta-2026-12-02",
+      "L": 3,
+      "deep": false,
+      "n": 120,
+      "instrument_gate": 0.0,
+      "g0_exact_on_pilot": 0.917,
+      "stopped": "INSTRUMENT_GATE_FAILED"
+    },
+    {
+      "salt": "ksr9s-alpha-2026-12-02",
+      "L": 4,
+      "deep": true,
+      "n": 120,
+      "instrument_gate": 0.0,
+      "g0_exact_on_pilot": 0.917,
+      "stopped": "INSTRUMENT_GATE_FAILED"
+    },
+    {
+      "salt": "ksr9s-beta-2026-12-02",
+      "L": 4,
+      "deep": true,
+      "n": 120,
+      "instrument_gate": 0.0,
+      "g0_exact_on_pilot": 1.0,
+      "stopped": "INSTRUMENT_GATE_FAILED"
+    }
+  ],
+  "min_gate": 0.0,
+  "verdict": "STOPPED_INSTRUMENT_GATE_FAILED",
+  "hypotheses": {
+    "P0_instrument_gate": {
+      "supported": false,
+      "observed": 0.0
+    },
+    "H1_main_L3": {
+      "supported": false
+    },
+    "H5_deep_L4": {
+      "supported": false
+    }
+  },
+  "limits": [
+    "Constructed DNF microcosm; 6 pilot examples create ties so weighting matters.",
+    "Only one alternative program P per salt; it is not searched or admitted.",
+    "Engine not sealed; no external reviewer; 0 model calls."
+  ]
+}

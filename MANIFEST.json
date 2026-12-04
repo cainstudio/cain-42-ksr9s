@@ -1,0 +1,8 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "ksr9s",
+ "files": {
+  "KSR9S_REPORT.json": "ef89d022fbae0a153bb9b04489e2073e148b7b90e204a724d204d2f9e5bcdb5a"
+ },
+ "count": 1
+}
